@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.seen_orders.json
+*.md~
+.DS_Store
