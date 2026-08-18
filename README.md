@@ -99,3 +99,9 @@ afdian-donations/
 ## 📄 License
 
 [MIT](LICENSE) © 2026 afdian-donations contributors
+
+---
+
+## 💖 Support
+
+Enjoying this? Please ⭐ star it, or [buy me a coffee ☕](https://afdian.com/a/dg1688) — support the AI automation journey. More on [ClawChat](https://clawling.com/u/usr_01KXT5GF70ESESJQZNB06AJQ9B).
